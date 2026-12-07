@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PocketBox — Privacy Policy / Chính Sách Quyền Riêng Tư</title>
+  <link rel="canonical" href="https://hungdd1609.github.io/pocketbox/privacy-policy.html" />
+  <style>
+    :root {
+      --bg: #0b1020;
+      --card: #141c33;
+      --border: rgba(255, 255, 255, 0.12);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #f5b544;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 64px;
+    }
+    .container { max-width: 860px; margin: 0 auto; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px;
+      margin-bottom: 24px;
+    }
+    h1 { margin-top: 0; font-size: 1.8rem; color: var(--accent); }
+    h2 { margin-top: 24px; font-size: 1.25rem; color: #fff; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+    p, li { color: var(--text); }
+    .meta { color: var(--muted); font-size: 0.92rem; }
+    code {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 2px 6px;
+      border-radius: 6px;
+      color: var(--accent);
+    }
+    a { color: var(--accent); }
+    .lang-nav { display: flex; gap: 12px; margin-bottom: 20px; }
+    .lang-nav a {
+      text-decoration: none;
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="lang-nav" aria-label="Language switcher">
+      <a href="#en">English</a>
+      <a href="#vi">Tiếng Việt</a>
+    </nav>
+
+    <!-- ==================== ENGLISH VERSION ==================== -->
+    <section id="en" class="card" lang="en">
+      <h1>Privacy Policy — PocketBox</h1>
+      <p class="meta">
+        Effective Date: December 5, 2026 &middot; Canonical URL: <a href="https://hungdd1609.github.io/pocketbox/privacy-policy.html"><code>https://hungdd1609.github.io/pocketbox/privacy-policy.html</code></a> &middot; Contact: <a href="mailto:hungdd91@gmail.com"><code>hungdd91@gmail.com</code></a>
+      </p>
+      <p>
+        <strong>PocketBox</strong> ("the App") is an offline-first 6-in-1 casual puzzle collection for Android and iOS.
+        We respect your privacy and do not require account registration, login, or cloud profiles.
+      </p>
+
+      <h2>1. Data Stored Locally on Your Device (Offline Gameplay)</h2>
+      <ul>
+        <li><strong>Gameplay Progress &amp; Preferences:</strong> High scores, mid-game auto-saves, virtual coins, XP/levels, daily quest progress, streak counters, unlocked cosmetic themes, and audio/haptic/language settings are stored <strong>100% locally on your device</strong> via platform local storage (<code>SharedPreferences</code> / <code>NSUserDefaults</code>).</li>
+        <li>We do <strong>not</strong> operate proprietary backend servers and never transmit your puzzle saves or gameplay history off your device.</li>
+        <li><strong>No Third-Party Analytics SDKs:</strong> PocketBox does <strong>not</strong> bundle third-party behavioral analytics or attribution SDKs (such as Firebase Analytics, Meta/Facebook SDK, or AppsFlyer).</li>
+      </ul>
+
+      <h2>2. Third-Party SDKs &amp; Data Collected When Online</h2>
+      <p>When your device has an active internet connection, PocketBox uses the following official platform SDKs:</p>
+      <ul>
+        <li>
+          <strong>Google AdMob (<code>google_mobile_ads</code>):</strong> Displays optional Rewarded Ads, Banner Ads, and capped Interstitial Ads (unless you purchase <em>Remove Ads</em>). Google AdMob may collect and process:
+          <ul>
+            <li>Device &amp; Advertising Identifiers (iOS IDFA only if you grant permission via App Tracking Transparency; Android Advertising ID).</li>
+            <li>Coarse IP-based geographic location (country/region/city level).</li>
+            <li>Ad interaction events (ad views, taps, rewarded completions) and basic device/SDK diagnostics &amp; crash data for fraud prevention, frequency capping, and ad delivery.</li>
+          </ul>
+          Ad requests are configured with <code>MaxAdContentRating.pg</code> for general audiences aged 13+. See <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a>.
+        </li>
+        <li>
+          <strong>Google User Messaging Platform (UMP SDK):</strong> Collects and stores your GDPR / EEA / UK / US state privacy consent choices so ads respect your personalized vs. non-personalized preference. Whenever required in your region, you can review or withdraw consent at any time in <strong>Settings &rarr; Ad Privacy Options</strong> inside the App.
+        </li>
+        <li>
+          <strong>Apple App Tracking Transparency (ATT — iOS 14.5+):</strong> On iOS, after UMP consent completes, the system may ask permission to access the Advertising Identifier (IDFA). Declining tracking does not restrict any offline puzzle features; AdMob will simply show non-personalized ads.
+        </li>
+        <li>
+          <strong>In-App Purchases (<code>in_app_purchase</code> — Apple App Store &amp; Google Play Billing):</strong> If you purchase or restore the non-consumable <em>Remove Ads</em> upgrade, payment processing is handled exclusively by Apple or Google. We never receive or store your credit card or billing credentials; the App only receives a boolean purchase/restoration confirmation token to disable ads locally.
+        </li>
+      </ul>
+
+      <h2>3. Target Audience &amp; Children's Privacy (13+)</h2>
+      <p>
+        PocketBox is designed for general audiences aged <strong>13 and older</strong> and is not directed to children under 13.
+        We do not knowingly collect personal information from children under 13 (COPPA / GDPR-K). If you believe a child under 13 has provided data through third-party ad services, please contact us at <code>hungdd91@gmail.com</code>.
+      </p>
+
+      <h2>4. Your Rights, Data Deletion &amp; Controls</h2>
+      <ul>
+        <li><strong>Delete Local Data:</strong> Uninstalling the App or clearing app storage in your OS settings permanently deletes 100% of locally saved game data.</li>
+        <li><strong>Reset / Limit Ad Tracking:</strong> You can revoke ad consent via <strong>Settings &rarr; Ad Privacy Options</strong> (where applicable) or disable personalized ads in iOS (<em>Settings &rarr; Privacy &amp; Security &rarr; Tracking</em>) and Android (<em>Settings &rarr; Google &rarr; Ads</em>).</li>
+        <li><strong>Contact Us:</strong> For privacy inquiries or GDPR/CCPA requests, email <code>hungdd91@gmail.com</code> or visit <code>https://hungdd1609.github.io/pocketbox/privacy-policy.html</code>.</li>
+      </ul>
+    </section>
+
+    <!-- ==================== VIETNAMESE VERSION ==================== -->
+    <section id="vi" class="card" lang="vi">
+      <h1>Chính Sách Quyền Riêng Tư — PocketBox</h1>
+      <p class="meta">
+        Ngày có hiệu lực: 05/12/2026 &middot; Địa chỉ chính thức: <a href="https://hungdd1609.github.io/pocketbox/privacy-policy.html"><code>https://hungdd1609.github.io/pocketbox/privacy-policy.html</code></a> &middot; Liên hệ: <a href="mailto:hungdd91@gmail.com"><code>hungdd91@gmail.com</code></a>
+      </p>
+      <p>
+        <strong>PocketBox</strong> ("Ứng dụng") là bộ sưu tập 6 trò chơi giải đố ngoại tuyến (offline-first) trên Android và iOS.
+        Ứng dụng không yêu cầu đăng ký tài khoản, không thu thập tên, số điện thoại hay danh bạ của bạn.
+      </p>
+
+      <h2>1. Dữ Liệu Lưu Cục Bộ Trên Thiết Bị (Chơi Offline)</h2>
+      <ul>
+        <li><strong>Tiến độ chơi &amp; Cài đặt:</strong> Điểm cao, ván chơi dở tự lưu (auto-save), Xu ảo, cấp độ XP, nhiệm vụ ngày, chuỗi ngày (streak), giao diện đã mở khóa và tùy chọn âm thanh/rung/ngôn ngữ được lưu <strong>100% cục bộ ngay trên thiết bị của bạn</strong> (<code>SharedPreferences</code> / <code>NSUserDefaults</code>).</li>
+        <li>Chúng tôi <strong>không</strong> vận hành máy chủ riêng để tải lên hay lưu trữ lịch sử ván chơi của bạn.</li>
+        <li><strong>Không tích hợp SDK Phân tích bên thứ ba:</strong> Ứng dụng <strong>không</strong> gắn Firebase Analytics, Facebook SDK hay bất kỳ SDK theo dõi hành vi bên thứ ba nào ngoài dịch vụ quảng cáo và thanh toán Cửa hàng nêu dưới đây.</li>
+      </ul>
+
+      <h2>2. Dữ Liệu Do Các SDK Bên Thứ Ba Thu Thập Khi Có Mạng</h2>
+      <ul>
+        <li>
+          <strong>Google AdMob (<code>google_mobile_ads</code>):</strong> Hiển thị Quảng cáo nhận thưởng tự chọn, Banner và Quảng cáo chuyển cảnh có giới hạn tần suất (trừ khi bạn mua gói <em>Gỡ quảng cáo</em>). Khi có kết nối mạng, Google AdMob có thể thu thập:
+          <ul>
+            <li>Mã định danh quảng cáo của thiết bị (IDFA trên iOS chỉ khi bạn cho phép qua hộp thoại ATT; Advertising ID trên Android).</li>
+            <li>Vị trí địa lý tương đối theo địa chỉ IP (mức quốc gia/vùng).</li>
+            <li>Sự kiện hiển thị/nhấn quảng cáo và thông tin chẩn đoán kỹ thuật/lỗi crash nhằm chống gian lận, giới hạn tần suất và phân phối quảng cáo phù hợp (cấu hình nội dung <code>MaxAdContentRating.pg</code> cho độ tuổi 13+). Xem thêm <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Chính sách Quyền riêng tư của Google</a>.</li>
+          </ul>
+        </li>
+        <li>
+          <strong>Google User Messaging Platform (UMP SDK):</strong> Quản lý biểu mẫu đồng ý quyền riêng tư theo quy định GDPR (Châu Âu/Anh) và các bang Hoa Kỳ. Tại các khu vực áp dụng, bạn có thể xem lại hoặc rút lại sự đồng ý bất cứ lúc nào tại mục <strong>Cài đặt &rarr; Tùy chọn quyền riêng tư quảng cáo</strong> trong Ứng dụng.
+        </li>
+        <li>
+          <strong>Apple App Tracking Transparency (ATT — iOS 14.5+):</strong> Trên iOS, chỉ sau khi bước đồng ý UMP hoàn tất, hệ điều hành mới hiển thị lời nhắc xin quyền truy cập mã quảng cáo IDFA. Nếu bạn từ chối, bạn vẫn chơi toàn bộ 6 trò chơi bình thường 100% và chỉ nhận quảng cáo không cá nhân hóa.
+        </li>
+        <li>
+          <strong>Giao dịch Trong Ứng dụng (<code>in_app_purchase</code> — Apple App Store &amp; Google Play Billing):</strong> Mọi thanh toán và khôi phục gói <em>Gỡ quảng cáo</em> đều do Apple hoặc Google trực tiếp xử lý bảo mật. Chúng tôi không bao giờ tiếp cận hay lưu thông tin thẻ thanh toán của bạn.
+        </li>
+      </ul>
+
+      <h2>3. Độ Tuổi Áp Dụng &amp; Quyền Riêng Tư Trẻ Em (13+)</h2>
+      <p>
+        PocketBox hướng tới người dùng từ <strong>13 tuổi trở lên</strong> và không nhắm tới trẻ em dưới 13 tuổi.
+        Chúng tôi không chủ ý thu thập dữ liệu cá nhân của trẻ dưới 13 tuổi. Nếu phụ huynh cần hỗ trợ kiểm tra hoặc xóa dữ liệu liên quan đến đối tác quảng cáo, vui lòng liên hệ <code>hungdd91@gmail.com</code>.
+      </p>
+
+      <h2>4. Quyền Kiểm Soát &amp; Xóa Dữ Liệu Của Bạn</h2>
+      <ul>
+        <li><strong>Xóa dữ liệu cục bộ:</strong> Gỡ cài đặt Ứng dụng hoặc xóa dữ liệu ứng dụng trong Cài đặt hệ điều hành sẽ xóa vĩnh viễn toàn bộ dữ liệu lưu trên máy.</li>
+        <li><strong>Quản lý quảng cáo cá nhân hóa:</strong> Điều chỉnh trong <strong>Cài đặt &rarr; Tùy chọn quyền riêng tư quảng cáo</strong> (nếu khu vực yêu cầu) hoặc tắt theo dõi quảng cáo trong Cài đặt iOS / Android của thiết bị.</li>
+        <li><strong>Liên hệ hỗ trợ:</strong> Mọi câu hỏi về quyền riêng tư xin gửi tới <code>hungdd91@gmail.com</code> hoặc truy cập <code>https://hungdd1609.github.io/pocketbox/privacy-policy.html</code>.</li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>
